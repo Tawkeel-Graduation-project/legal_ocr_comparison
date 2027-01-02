@@ -1,0 +1,11 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+secrets/
+*-key.json
+service-account*.json
+
+# Python
+__pycache__/
+*.pyc
